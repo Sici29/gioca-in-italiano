@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-27T17:06:27+00:00",
+ "generated_at": "2026-11-28T19:06:36+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -27,17 +27,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 29548874,
-       "downloads": 22,
+       "downloads": 34,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4047363.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 29548874,
-      "downloads": 22,
+      "downloads": 34,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4047363.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 22
+     "downloads": 34
     },
     {
      "tag": "v1.0.3989635.0",
@@ -321,7 +321,7 @@
       {
        "name": "Installatore_Traduzione_NTE.exe",
        "size": 18290194,
-       "downloads": 30,
+       "downloads": 31,
        "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
       },
       {
@@ -334,10 +334,10 @@
      "download": {
       "name": "Installatore_Traduzione_NTE.exe",
       "size": 18290194,
-      "downloads": 30,
+      "downloads": 31,
       "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
      },
-     "downloads": 36
+     "downloads": 37
     },
     {
      "tag": "v1.4",
@@ -681,7 +681,7 @@
      "star-citizen",
      "windows-installer"
     ],
-    "pushed_at": "2026-11-25T16:24:21Z"
+    "pushed_at": "2026-11-28T11:54:20Z"
    },
    "marker": {
     "nome_gioco": "Star Citizen",
@@ -690,6 +690,29 @@
     "motore_installazione": "global_ini"
    },
    "releases": [
+    {
+     "tag": "sc-4.10-r6",
+     "name": "Traduzione italiana Star Citizen 4.10 - Revisione 6",
+     "date": "2026-11-28T11:54:52Z",
+     "body": "# Traduzione italiana Star Citizen 4.10 — Revisione 6\n\nLa R6 corregge l'errore `'WindowsPath' object has no attribute 'strip'` che interrompeva l'installazione dopo aver premuto **1** o **Invio** nel menu. Supporta **Star Citizen LIVE 4.10.3, build `13220821`**.\n\nSe hai incontrato l'errore con la R4 o la R5, chiudi Star Citizen e RSI Launcher, apri `StarCitizen_Traduzione_Italiana_4.10_R6.exe` e premi **Invio**. L'installer crea il backup e installa i testi in italiano con audio inglese.\n\nIl catalogo è identico a quello della R5, incluse le **989 voci** aggiornate per far corrispondere i nomi alle mappe e alle guide inglesi. Se hai già installato correttamente la R5, puoi continuare a usare gli stessi testi.\n\nInstallazione con **1** e con **Invio**, backup e ripristino sono stati collaudati sull'EXE in una LIVE simulata con una traduzione precedente.\n\n- **Dimensione EXE** 18.298.388 byte\n- **SHA-256 EXE** `C3FBCBB80472A4B713747D91760593CDDF253CA2266C5099A104A8BD6A146F00`\n- **SHA-256 catalogo italiano** `243E2AF83A3D473F1492703B22F62ECD6ECE5251C7BDE0D70AA39CECA0D2613A`\n",
+     "url": "https://github.com/Sici29/SC-Italian-Translation/releases/tag/sc-4.10-r6",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
+       "size": 18298388,
+       "downloads": 3,
+       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
+      }
+     ],
+     "download": {
+      "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
+      "size": 18298388,
+      "downloads": 3,
+      "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
+     },
+     "downloads": 3
+    },
     {
      "tag": "sc-4.10-r4",
      "name": "Traduzione italiana Star Citizen 4.10 - R4 (LIVE 4.10.3, build 13220821)",
