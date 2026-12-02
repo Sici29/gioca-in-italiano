@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T12:11:07+00:00",
+ "generated_at": "2026-12-02T11:16:37+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -1167,6 +1167,17 @@
   }
  ],
  "proposals": [
+  {
+   "number": 2,
+   "title": "[Proposta]",
+   "url": "https://github.com/Sici29/Sici29/issues/2",
+   "votes": 0,
+   "up": 0,
+   "comments": 0,
+   "created": "2026-12-02T06:38:43Z",
+   "labels": [],
+   "in_lavorazione": false
+  },
   {
    "number": 1,
    "title": "[Proposta]",
