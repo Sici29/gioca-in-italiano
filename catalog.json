@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T17:26:02+00:00",
+ "generated_at": "2026-12-05T17:28:28+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -27,17 +27,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 29548874,
-       "downloads": 44,
+       "downloads": 45,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4047363.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 29548874,
-      "downloads": 44,
+      "downloads": 45,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4047363.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 44
+     "downloads": 45
     },
     {
      "tag": "v1.0.3989635.0",
@@ -321,7 +321,7 @@
       {
        "name": "Installatore_Traduzione_NTE.exe",
        "size": 18290194,
-       "downloads": 32,
+       "downloads": 34,
        "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
       },
       {
@@ -334,10 +334,10 @@
      "download": {
       "name": "Installatore_Traduzione_NTE.exe",
       "size": 18290194,
-      "downloads": 32,
+      "downloads": 34,
       "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
      },
-     "downloads": 38
+     "downloads": 40
     },
     {
      "tag": "v1.4",
