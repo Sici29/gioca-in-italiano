@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T05:24:11+00:00",
+ "generated_at": "2026-12-09T17:18:25+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -27,17 +27,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 29548874,
-       "downloads": 48,
+       "downloads": 49,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4047363.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 29548874,
-      "downloads": 48,
+      "downloads": 49,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4047363.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 48
+     "downloads": 49
     },
     {
      "tag": "v1.0.3989635.0",
@@ -514,7 +514,7 @@
       {
        "name": "AION2_Italiano_Setup_1.0.1_build26429009.exe",
        "size": 27257011,
-       "downloads": 3,
+       "downloads": 4,
        "url": "https://github.com/Sici29/AION2-Italian-Translation/releases/download/1.0.1/AION2_Italiano_Setup_1.0.1_build26429009.exe"
       },
       {
@@ -533,10 +533,10 @@
      "download": {
       "name": "AION2_Italiano_Setup_1.0.1_build26429009.exe",
       "size": 27257011,
-      "downloads": 3,
+      "downloads": 4,
       "url": "https://github.com/Sici29/AION2-Italian-Translation/releases/download/1.0.1/AION2_Italiano_Setup_1.0.1_build26429009.exe"
      },
-     "downloads": 7
+     "downloads": 8
     },
     {
      "tag": "1.0.0",
@@ -701,17 +701,17 @@
       {
        "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
        "size": 18298388,
-       "downloads": 6,
+       "downloads": 7,
        "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
       }
      ],
      "download": {
       "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
       "size": 18298388,
-      "downloads": 6,
+      "downloads": 7,
       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
      },
-     "downloads": 6
+     "downloads": 7
     },
     {
      "tag": "sc-4.10-r4",
