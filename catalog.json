@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T00:36:45+00:00",
+ "generated_at": "2026-12-12T08:24:46+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -10,12 +10,35 @@
     "html_url": "https://github.com/Sici29/Aniimo-Italian-Translation",
     "stargazers_count": 9,
     "topics": [],
-    "pushed_at": "2026-12-10T16:23:18Z"
+    "pushed_at": "2026-12-11T21:00:34Z"
    },
    "marker": {
     "steam_appid": 4126040
    },
    "releases": [
+    {
+     "tag": "v1.0.4168523.0",
+     "name": "v1.0.4168523.0 - Aniimo Stagione 2, aggiornamento Steam",
+     "date": "2026-12-11T21:00:34Z",
+     "body": "# Aniimo Stagione 2 — aggiornamento Steam\n\nPer **Aniimo su Steam**, client **4168523** (build Steam **27311259**).\n\nAggiornate tutte le **631 voci** toccate dalla patch (17 nuove e 614 modificate). Il catalogo copre **159.572 voci**, senza fallback all'inglese. Tra le voci aggiornate, Argos e Brandt mantengono il loro nome originale.\n\nL'aggiornamento include il Festival Stella Gelida, dialoghi e obiettivi stagionali, nuove soglie della Dimora e correzioni alle descrizioni delle abilità.\n\n1. Scarica **Aniimo-Italian-Translation.exe** e chiudi il gioco e il launcher.\n2. Apri l'installer e premi **Invio**. Se il gioco non viene rilevato, sposta l'EXE accanto ad `Aniimo.exe` e riaprilo.\n3. Avvia il gioco e seleziona **Inglese**. Per ripristinare i file originali, chiudi il gioco e scegli **2** nell'installer.\n\nInstallazione e ripristino verificati su una copia isolata dei file Steam. La resa a schermo non è stata verificata in gioco. Per segnalare un problema, apri una [Issue su GitHub](https://github.com/Sici29/Aniimo-Italian-Translation/issues).\n\nSHA-256 dell'EXE: `5eb02fa38221c5a8e5969cb2877bcbb1e8fac66476501fab37ddccaeb7cf7324`\n",
+     "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/tag/v1.0.4168523.0",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Aniimo-Italian-Translation.exe",
+       "size": 31113748,
+       "downloads": 7,
+       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4168523.0/Aniimo-Italian-Translation.exe"
+      }
+     ],
+     "download": {
+      "name": "Aniimo-Italian-Translation.exe",
+      "size": 31113748,
+      "downloads": 7,
+      "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4168523.0/Aniimo-Italian-Translation.exe"
+     },
+     "downloads": 7
+    },
     {
      "tag": "v1.0.4157649.0",
      "name": "v1.0.4157649.0 - Aniimo Stagione 2 in italiano",
@@ -27,17 +50,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 31112460,
-       "downloads": 4,
+       "downloads": 13,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4157649.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 31112460,
-      "downloads": 4,
+      "downloads": 13,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4157649.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 4
+     "downloads": 13
     },
     {
      "tag": "v1.0.4047363.0",
@@ -268,29 +291,6 @@
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3743667.0/Aniimo-Italian-Translation.exe"
      },
      "downloads": 27
-    },
-    {
-     "tag": "v1.0.3732728.0",
-     "name": "Aniimo Traduzione Italiana 1.0.3732728.0",
-     "date": "2026-10-15T16:40:13Z",
-     "body": "# Aniimo — Traduzione italiana 1.0.3732728.0\n\nAggiornamento completo per la nuova patch del client Steam **1.0.3732728.0** (build 3732728), con traduzione di tutte le nuove stringhe e testi aggiornati al 100,00%.\n\n### Novità dell'aggiornamento:\n\n- **Supporto ufficiale alla build Steam 3732728**:\n  - Piena compatibilità con l'aggiornamento ufficiale di Aniimo rilasciato su Steam il 15 ottobre 2026.\n  - Catalogo espanso a **112.365 chiavi totali** con copertura al **100,00%** (59 nuove chiavi e 211 stringhe modificate, interamente tradotte e revisionate; 2 stringhe obsolete rimosse dagli sviluppatori).\n  - 0 stringhe mancanti o non tradotte.\n- **Dettaglio testi aggiornati e tradotti**:\n  - **Set e accessori tematici Detective (Batlock Holmes)**: tradotte tutte le nuove voci di personalizzazione, acconciature, accessori, descrizioni e citazioni tematiche investigative (*\"Batlock Holmes\"*, *\"Asso delle Indagini\"*, *\"Deduzione Brillante\"*, *\"Deduzione Elementare\"*, *\"Treccia della Lucidità\"*, *\"Orecchie da Pipistrello Spione\"*).\n  - **Boss Omega**: tradotte e uniformate tutte le varianti boss Omega (*\"Infergon Omega\"*, *\"Tuckin Omega\"*, *\"Sherro Omega\"*, *\"Glynsera Omega\"*, *\"BOSS Infergon\"*).\n  - **Costruzione e combo della Base**: tradotti e corretti i comandi per la gestione e posizionamento arredi (*\"Premi la scheda Combo\"*, *\"Premi un arredo per aprire direttamente il Negozio di Arredamento e acquistarlo\"*, *\"Categoria Combo di Sistema\"*, *\"Raduno della Luna del Raccolto - Insieme\"*).\n- **Tutte le funzionalità confermate e operative**:\n  - Selezione della lingua da sostituire (opzione `8` nel menu o parametro `--target`): mantieni sia l'Inglese che l'Italiano attivi e selezionabili nelle impostazioni del gioco.\n  - Avviso dedicato per versioni non-Steam (Pawprint o standalone).\n  - Risoluzione del controllo di download della cache con sincronizzazione affidabile.\n  - Backup e ripristino automatici con un clic (opzione `2`).\n- **Qualità e test**:\n  - Suite completa di **161 test unitari superati con successo** (0 errori, 0 fallimenti).\n  - Installazione e verifica live con esito 100% compatibile sui file reali di Steam.\n\n### Installazione\n\n1. Chiudi Aniimo e il launcher.\n2. Apri **Aniimo-Italian-Translation.exe** e premi Invio (oppure opzione 8 per cambiare la lingua da sostituire).\n3. Nel gioco seleziona la lingua sostituita (Inglese per impostazione predefinita, oppure la lingua scelta).\n\nSe il gioco non viene trovato automaticamente, sposta l'installer accanto ad `Aniimo.exe` e riaprilo, oppure seleziona la cartella con l'opzione 4.\n",
-     "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/tag/v1.0.3732728.0",
-     "prerelease": false,
-     "assets": [
-      {
-       "name": "Aniimo-Italian-Translation.exe",
-       "size": 45275512,
-       "downloads": 52,
-       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3732728.0/Aniimo-Italian-Translation.exe"
-      }
-     ],
-     "download": {
-      "name": "Aniimo-Italian-Translation.exe",
-      "size": 45275512,
-      "downloads": 52,
-      "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3732728.0/Aniimo-Italian-Translation.exe"
-     },
-     "downloads": 52
     }
    ]
   },
@@ -321,7 +321,7 @@
       {
        "name": "Installatore_Traduzione_NTE.exe",
        "size": 18290194,
-       "downloads": 35,
+       "downloads": 36,
        "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
       },
       {
@@ -334,10 +334,10 @@
      "download": {
       "name": "Installatore_Traduzione_NTE.exe",
       "size": 18290194,
-      "downloads": 35,
+      "downloads": 36,
       "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
      },
-     "downloads": 42
+     "downloads": 43
     },
     {
      "tag": "v1.4",
@@ -701,17 +701,17 @@
       {
        "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
        "size": 18298388,
-       "downloads": 8,
+       "downloads": 10,
        "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
       }
      ],
      "download": {
       "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
       "size": 18298388,
-      "downloads": 8,
+      "downloads": 10,
       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
      },
-     "downloads": 8
+     "downloads": 10
     },
     {
      "tag": "sc-4.10-r4",
