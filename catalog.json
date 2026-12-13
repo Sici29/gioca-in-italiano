@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T08:24:46+00:00",
+ "generated_at": "2026-12-13T00:30:02+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -10,12 +10,35 @@
     "html_url": "https://github.com/Sici29/Aniimo-Italian-Translation",
     "stargazers_count": 9,
     "topics": [],
-    "pushed_at": "2026-12-11T21:00:34Z"
+    "pushed_at": "2026-12-12T10:12:45Z"
    },
    "marker": {
     "steam_appid": 4126040
    },
    "releases": [
+    {
+     "tag": "v1.0.4175311.0",
+     "name": "v1.0.4175311.0 - Aniimo Stagione 2, aggiornamento Steam",
+     "date": "2026-12-12T10:12:45Z",
+     "body": "# Aniimo Stagione 2 — aggiornamento Steam\n\nPer **client 4175311, build Steam 27338120**. Aggiornate tutte le **183 voci** modificate dalla patch: arredi di Stella Gelida, dialoghi, obiettivi, abilità e guida a Trama di luce.\n\nSe hai già la versione precedente, **riapplica la traduzione** per vedere i nuovi testi in italiano.\n\n1. Chiudi Aniimo e il launcher.\n2. Scarica e apri **Aniimo-Italian-Translation.exe**, poi premi **Invio**. Se il gioco non viene rilevato, sposta l'installer accanto ad `Aniimo.exe` e riaprilo.\n3. Nel gioco seleziona **Inglese**, salvo che tu abbia scelto un'altra lingua da sostituire.\n\nPer ripristinare i file originali, chiudi il gioco e scegli **2** nell'installer.\n\nInstallazione e ripristino verificati su una copia Steam isolata: 159.572 voci rilette, zero fallback all'inglese. La resa a schermo non è stata verificata in gioco.\n\nSHA-256 dell'EXE: `4c7f2f7ce7020d3609d64fa2e6b476d15777e679ed784378d8ba3b312138cb75`\n",
+     "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/tag/v1.0.4175311.0",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Aniimo-Italian-Translation.exe",
+       "size": 31115137,
+       "downloads": 4,
+       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4175311.0/Aniimo-Italian-Translation.exe"
+      }
+     ],
+     "download": {
+      "name": "Aniimo-Italian-Translation.exe",
+      "size": 31115137,
+      "downloads": 4,
+      "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4175311.0/Aniimo-Italian-Translation.exe"
+     },
+     "downloads": 4
+    },
     {
      "tag": "v1.0.4168523.0",
      "name": "v1.0.4168523.0 - Aniimo Stagione 2, aggiornamento Steam",
@@ -27,17 +50,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 31113748,
-       "downloads": 7,
+       "downloads": 15,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4168523.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 31113748,
-      "downloads": 7,
+      "downloads": 15,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4168523.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 7
+     "downloads": 15
     },
     {
      "tag": "v1.0.4157649.0",
@@ -268,29 +291,6 @@
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3746914.0/Aniimo-Italian-Translation.exe"
      },
      "downloads": 113
-    },
-    {
-     "tag": "v1.0.3743667.0",
-     "name": "Aniimo Traduzione Italiana 1.0.3743667.0",
-     "date": "2026-10-17T07:27:26Z",
-     "body": "# Aniimo — Traduzione italiana 1.0.3743667.0\n\nAggiornamento completo per la nuova patch del client Steam **1.0.3743667.0** (build 3743667), con traduzione di tutte le nuove stringhe e testi aggiornati al 100,00%.\n\n### Novità dell'aggiornamento:\n\n- **Supporto ufficiale alla build Steam 3743667**:\n  - Piena compatibilità con l'aggiornamento ufficiale di Aniimo rilasciato su Steam il 17 ottobre 2026.\n  - Catalogo espanso a **112.418 chiavi totali** con copertura al **100,00%** (53 nuove chiavi e 21 stringhe modificate, interamente tradotte e revisionate).\n  - 0 stringhe mancanti o non tradotte (0 fallback).\n- **Dettaglio testi aggiornati e tradotti**:\n  - **Pacchetti a scaglioni e doni del negozio**: tradotte tutte le voci di progressione dei pacchetti consecutivi del negozio (*\"A Scaglioni\"*, *\"Grandi Doni a Scaglioni\"*, *\"Dopo aver ottenuto il pacchetto precedente, sblocca il successivo in ordine!\"*, *\"Acquistato\"*, *\"Tempo Rimanente\"*, numerazione sequenziale da 1 a 13).\n  - **Nuove espressioni e accessori cosmetici**: tradotti i nuovi accessori per personaggi e Aniimo ed espressioni (*\"Domanda Profonda\"*, *\"Sudore Tattico\"*, *\"Stizzito\"*, con le relative descrizioni contestuali).\n  - **Oggetti Tenuti Leggendari e forzieri**: tradotti i selettori e le descrizioni degli Oggetti Tenuti di qualità Leggendaria (*\"Selezione Oggetto Tenuto Leggendario\"*, *\"Puoi scegliere come ricompensa uno degli Oggetti Tenuti di qualità Leggendaria.\"*, *\"L'elenco degli Oggetti Tenuti Leggendari è il seguente...\"*, *\"Questo Forziere è già stato aperto da qualcun altro.\"*).\n  - **Evento Raduno del Raccolto e bonus ESP**: tradotte le ricompense evento e la lettera di ringraziamento per l'organizzazione del Raduno del Raccolto, oltre alla notifica del bonus ESP raddoppiato sotto il livello 70 (*\"Bonus attivo: la quota di ESP ottenuta al di sotto del livello 70 è raddoppiata.\"*).\n  - **Rifiniture Glamour Star e terminologia**: aggiornati i testi dell'evento *Glamour Star* (inclusa la valutazione dell'Onda d'Urto), allineati *\"Stadio Lumin\"* e *\"Ambra del Sogno di Farfalla\"*, e rifinite le descrizioni dello strumento per Aniimo.\n- **Tutte le funzionalità confermate e operative**:\n  - Selezione della lingua da sostituire (opzione `8` nel menu o parametro `--target`): mantieni sia l'Inglese che l'Italiano attivi e selezionabili nelle impostazioni del gioco.\n  - Avviso dedicato per versioni non-Steam (Pawprint o standalone).\n  - Risoluzione del controllo di download della cache con sincronizzazione affidabile.\n  - Backup e ripristino automatici con un clic (opzione `2`).\n- **Qualità e test**:\n  - Suite completa di **161 test unitari superati con successo** (0 errori, 0 fallimenti).\n  - Installazione e verifica live con esito 100% compatibile sui file reali di Steam.\n\n### Installazione\n\n1. Chiudi Aniimo e il launcher.\n2. Apri **Aniimo-Italian-Translation.exe** e premi Invio (oppure opzione 8 per cambiare la lingua da sostituire).\n3. Nel gioco seleziona la lingua sostituita (Inglese per impostazione predefinita, oppure la lingua scelta).\n\nSe il gioco non viene trovato automaticamente, sposta l'installer accanto ad `Aniimo.exe` e riaprilo, oppure seleziona la cartella con l'opzione 4.\n",
-     "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/tag/v1.0.3743667.0",
-     "prerelease": false,
-     "assets": [
-      {
-       "name": "Aniimo-Italian-Translation.exe",
-       "size": 45276215,
-       "downloads": 27,
-       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3743667.0/Aniimo-Italian-Translation.exe"
-      }
-     ],
-     "download": {
-      "name": "Aniimo-Italian-Translation.exe",
-      "size": 45276215,
-      "downloads": 27,
-      "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3743667.0/Aniimo-Italian-Translation.exe"
-     },
-     "downloads": 27
     }
    ]
   },
