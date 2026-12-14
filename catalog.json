@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T00:30:02+00:00",
+ "generated_at": "2026-12-14T05:17:35+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -27,17 +27,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 31115137,
-       "downloads": 4,
+       "downloads": 10,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4175311.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 31115137,
-      "downloads": 4,
+      "downloads": 10,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4175311.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 4
+     "downloads": 10
     },
     {
      "tag": "v1.0.4168523.0",
@@ -321,7 +321,7 @@
       {
        "name": "Installatore_Traduzione_NTE.exe",
        "size": 18290194,
-       "downloads": 36,
+       "downloads": 37,
        "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
       },
       {
@@ -334,10 +334,10 @@
      "download": {
       "name": "Installatore_Traduzione_NTE.exe",
       "size": 18290194,
-      "downloads": 36,
+      "downloads": 37,
       "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
      },
-     "downloads": 43
+     "downloads": 44
     },
     {
      "tag": "v1.4",
@@ -514,7 +514,7 @@
       {
        "name": "AION2_Italiano_Setup_1.0.1_build26429009.exe",
        "size": 27257011,
-       "downloads": 4,
+       "downloads": 5,
        "url": "https://github.com/Sici29/AION2-Italian-Translation/releases/download/1.0.1/AION2_Italiano_Setup_1.0.1_build26429009.exe"
       },
       {
@@ -533,10 +533,10 @@
      "download": {
       "name": "AION2_Italiano_Setup_1.0.1_build26429009.exe",
       "size": 27257011,
-      "downloads": 4,
+      "downloads": 5,
       "url": "https://github.com/Sici29/AION2-Italian-Translation/releases/download/1.0.1/AION2_Italiano_Setup_1.0.1_build26429009.exe"
      },
-     "downloads": 8
+     "downloads": 9
     },
     {
      "tag": "1.0.0",
