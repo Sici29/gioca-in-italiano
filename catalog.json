@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T05:17:35+00:00",
+ "generated_at": "2026-12-15T17:00:29+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -27,17 +27,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 31115137,
-       "downloads": 10,
+       "downloads": 15,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4175311.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 31115137,
-      "downloads": 10,
+      "downloads": 15,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4175311.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 10
+     "downloads": 15
     },
     {
      "tag": "v1.0.4168523.0",
@@ -608,17 +608,17 @@
       {
        "name": "Fatekeeper-Italian-Translation.exe",
        "size": 7357852,
-       "downloads": 1,
+       "downloads": 2,
        "url": "https://github.com/Sici29/Fatekeeper-Italian-Translation/releases/download/0.1.4.1-R1/Fatekeeper-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Fatekeeper-Italian-Translation.exe",
       "size": 7357852,
-      "downloads": 1,
+      "downloads": 2,
       "url": "https://github.com/Sici29/Fatekeeper-Italian-Translation/releases/download/0.1.4.1-R1/Fatekeeper-Italian-Translation.exe"
      },
-     "downloads": 1
+     "downloads": 2
     },
     {
      "tag": "0.1.4-R1",
