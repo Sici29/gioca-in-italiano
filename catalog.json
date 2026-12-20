@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T13:32:34+00:00",
+ "generated_at": "2026-12-20T11:06:07+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -27,17 +27,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 31099458,
-       "downloads": 6,
+       "downloads": 11,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4192295.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 31099458,
-      "downloads": 6,
+      "downloads": 11,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4192295.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 6
+     "downloads": 11
     },
     {
      "tag": "v1.0.4175311.0",
@@ -321,7 +321,7 @@
       {
        "name": "Installatore_Traduzione_NTE.exe",
        "size": 18290194,
-       "downloads": 40,
+       "downloads": 41,
        "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
       },
       {
@@ -334,10 +334,10 @@
      "download": {
       "name": "Installatore_Traduzione_NTE.exe",
       "size": 18290194,
-      "downloads": 40,
+      "downloads": 41,
       "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
      },
-     "downloads": 47
+     "downloads": 48
     },
     {
      "tag": "v1.4",
@@ -681,7 +681,7 @@
      "star-citizen",
      "windows-installer"
     ],
-    "pushed_at": "2026-11-28T11:54:20Z"
+    "pushed_at": "2026-12-20T09:30:43Z"
    },
    "marker": {
     "nome_gioco": "Star Citizen",
@@ -690,6 +690,29 @@
     "motore_installazione": "global_ini"
    },
    "releases": [
+    {
+     "tag": "sc-5.0-r1",
+     "name": "Traduzione italiana Star Citizen 5.0 - R1 (5.0.0-live.13468618)",
+     "date": "2026-12-20T09:31:07Z",
+     "body": "# Traduzione italiana Star Citizen 5.0 — Revisione 1\n\nPrima revisione della localizzazione italiana non ufficiale per **Star Citizen LIVE 5.0.0** (*Alpha 5.0: New Horizons*, build `5.0.205.33738`, branch `sc-alpha-5.0.0`, change `13468618`, aggiornamento del 20 dicembre 2026).\n\n## Novità della 5.0-R1\n\n- **Copertura 100% manuale:** Tutte le **3.877 chiavi** aggiunte o modificate rispetto alla `4.10.3-13220821` (`3.703` aggiunte + `174` modificate) sono state tradotte e revisionate in 6 lotti dedicati.\n- **Nuovi contenuti inclusi:**\n  - **Toponimi procedurali Starchitect:** 1.417 voci mantenute nella grafia inglese originale per garantire compatibilità 1:1 con mappe, coordinate e guide.\n  - **Missioni e contratti:** aggiornamenti e nuovi contratti per Nyx e le bacheche di gilda/personali (`Local`, `Hockrow`, `EckhartSecurity`, `Adagio`, `Covalex`, `BitZeros`, `CB_URWG`, `Northrock`, `Vaughn`, `LingFamily`, `Shubin`, `FTL`, `Cornerstone`, `Headhunters`, `RedWind`, `BHG`, `MWCH01`, `MWPrologue`, `TheCollector`/Wikelo).\n  - **Dialoghi e interfacce:** linee vocali di Tessa Banister (ICC), terminali Starchitect, montacarichi, pannelli MFD, opzioni Telemetria di gioco e modalità cinema VR.\n  - **Veicoli, armi e oggetti:** nuovi veicoli, moduli, livree, armi, fabbricatori e progetti (`BP_*`), nuove armature/tute/abbigliamento e merci (`Gatala Fungi`, `Lumborb Pod`, `Pouchweed`).\n  - **Nomi canonici coerenti:** denominazioni inglesi preservate per stazioni, luoghi, modelli, livree, edizioni ed organizzazioni secondo la guida stilistica.\n- **Installer verificato:** include le correzioni del menu interattivo della `4.10-R6` e supporta nativamente `sc-alpha-5.0.0` (change `13468618`).\n\n## Compatibilità verificata\n\n- Ramo: `sc-alpha-5.0.0`\n- Build verificata: `5.0.205.33738`, change `13468618`\n- Chiavi inglesi: `94.907`\n- Delta rispetto alla `4.10.3-13220821`: `3.703` aggiunte, `154` rimosse, `174` modificate e `91.030` invariate\n- Chiavi aggiunte o modificate revisionate: `3.877 / 3.877` (100%)\n- SHA-256 sorgente inglese: `2F95FAD1BAD4E2607015D470A1AEBD1A8F724D815CAB890E3A93BE056D914424`\n\n## Integrità\n\n- Righe italiane: `94.907`\n- Traduzioni approvate manualmente: `93.981`\n- Integrazioni manuali prive di sorgente inglese: `636`\n- Stringhe non traducibili: `114`\n- Stringhe intenzionalmente vuote: `176`\n- Glossario vincolante: `4.806` voci\n- Chiavi UI protette per le maiuscole accentate: `2.066`\n- **Dimensione EXE:** `17.363.254` byte\n- **SHA-256 EXE:** `9EAB428B3EAB3E478FB41FA54772848CCCAB3D7684F48BF6FF830BA5F9443F43`\n- **SHA-256 catalogo italiano:** `62D2C20E84FEBBEA4992A54DDEAFC337169D3BF8EAD90CB507FCE6C4A0E625B4`\n\n## Installer unico\n\n```text\nStarCitizen_Traduzione_Italiana_5.0_R1.exe\n```\n\n## Installazione\n\n1. Chiudi Star Citizen e RSI Launcher.\n2. Scarica `StarCitizen_Traduzione_Italiana_5.0_R1.exe` (oppure avvia la versione precedente per l'aggiornamento automatico).\n3. Aprilo e premi **Invio**.\n4. Avvia il gioco.\n\nL'eseguibile non dispone di una firma digitale commerciale. Se SmartScreen mostra un avviso, confronta l'hash SHA-256 con quello pubblicato nella release prima di scegliere `Ulteriori informazioni` e `Esegui comunque`.\n\n## Componente incluso\n\nPer leggere il `Data.p4k`, l'installer incorpora StarBreaker 0.3.2 (licenza MIT):\nhttps://github.com/diogotr7/StarBreaker\n\n## Nota legale\n\nTraduzione fan non ufficiale, gratuita e non commerciale. Il progetto non è approvato, sponsorizzato o affiliato a Cloud Imperium Games o Roberts Space Industries. Per utilizzarla è necessaria una copia legittima e installata di Star Citizen.\n",
+     "url": "https://github.com/Sici29/SC-Italian-Translation/releases/tag/sc-5.0-r1",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
+       "size": 17363254,
+       "downloads": 1,
+       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
+      }
+     ],
+     "download": {
+      "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
+      "size": 17363254,
+      "downloads": 1,
+      "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
+     },
+     "downloads": 1
+    },
     {
      "tag": "sc-4.10-r6",
      "name": "Traduzione italiana Star Citizen 4.10 - Revisione 6",
@@ -701,17 +724,17 @@
       {
        "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
        "size": 18298388,
-       "downloads": 12,
+       "downloads": 13,
        "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
       }
      ],
      "download": {
       "name": "StarCitizen_Traduzione_Italiana_4.10_R6.exe",
       "size": 18298388,
-      "downloads": 12,
+      "downloads": 13,
       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-4.10-r6/StarCitizen_Traduzione_Italiana_4.10_R6.exe"
      },
-     "downloads": 12
+     "downloads": 13
     },
     {
      "tag": "sc-4.10-r4",
