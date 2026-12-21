@@ -59,9 +59,9 @@
     "cosa": "Interfaccia, missioni, oggetti e lore, tradotti a mano. Nomi di navi, luoghi e aziende restano in inglese, come nelle guide della community, e l'audio resta quello originale.",
     "nota_lingua": "Non devi cambiare niente nel gioco: la lingua la imposta l'installer, senza toccare le tue impostazioni grafiche e dei comandi.",
     "chiudi": "Star Citizen e RSI Launcher",
-    "avvio": "Fai doppio clic sul file e premi Invio: l'installer trova la cartella LIVE del gioco e fa un backup.",
-    "non_trova": "Se il gioco è su un altro disco, scegli l'opzione 4 e indica la cartella LIVE, quella che contiene Data.p4k e Bin64.",
-    "ripristino": "Chiudi gioco e launcher, riapri l'installer, scrivi 2 e premi Invio.",
+    "avvio": "Apri l'installer e controlla che mostri la cartella LIVE corretta. Nel menu premi Invio per installare o aggiornare la traduzione. Se hai già un installer, l'opzione 3 controlla se è disponibile una nuova versione.",
+    "non_trova": "Quando ti chiede di selezionare la cartella, premi Invio e scegli LIVE, quella che contiene Data.p4k e Bin64. Se sei già nel menu, usa l'opzione 4 per indicare o cambiare il percorso.",
+    "ripristino": "Chiudi Star Citizen e RSI Launcher. Riapri l'installer, scegli 2 e premi Invio. Alla richiesta di conferma scrivi s e premi Invio. Se premi solo Invio, il ripristino viene annullato. Serve un backup attivo.",
     "sviluppatore": "Cloud Imperium Games",
     "sito_gioco": "https://robertsspaceindustries.com/"
   },
