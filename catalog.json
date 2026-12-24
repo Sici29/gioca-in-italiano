@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T00:45:13+00:00",
+ "generated_at": "2026-12-24T15:54:12+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -30,7 +30,7 @@
       {
        "name": "Installatore_Traduzione_NTE.exe",
        "size": 18290194,
-       "downloads": 47,
+       "downloads": 50,
        "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
       },
       {
@@ -43,10 +43,10 @@
      "download": {
       "name": "Installatore_Traduzione_NTE.exe",
       "size": 18290194,
-      "downloads": 47,
+      "downloads": 50,
       "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
      },
-     "downloads": 55
+     "downloads": 58
     },
     {
      "tag": "v1.4",
@@ -202,12 +202,35 @@
     "html_url": "https://github.com/Sici29/Aniimo-Italian-Translation",
     "stargazers_count": 9,
     "topics": [],
-    "pushed_at": "2026-12-18T06:35:50Z"
+    "pushed_at": "2026-12-24T15:03:47Z"
    },
    "marker": {
     "steam_appid": 4126040
    },
    "releases": [
+    {
+     "tag": "v1.0.4238634.0",
+     "name": "v1.0.4238634.0 - Aggiornamento Steam Build 27627957 (4238634)",
+     "date": "2026-12-24T15:04:49Z",
+     "body": "# Aniimo Stagione 2 — aggiornamento Steam\n\nPer **client 4238634, build Steam 27627957**. Aggiornate tutte le **4.544 voci** della patch (1.195 aggiunte, 3.349 modificate, 119 rimosse), inclusi l'evento invernale e Festival Stella Gelida, pacchetti regalo Aniimo, *Indovina l'Aniimo*, obiettivi dei Distintivi Collezione regionali, *Indagine Ecologica di Idyll* e regole *Rinnovo Fulmine*. L'installer riconosce i nuovi font del gioco senza modificarli.\n\n**Se usavi la versione precedente, riapplica la traduzione.**\n\n1. Chiudi Aniimo e il launcher.\n2. Scarica e apri **Aniimo-Italian-Translation.exe**, poi premi **Invio**. Se il gioco non viene rilevato, sposta l'installer accanto ad `Aniimo.exe` e riaprilo.\n3. Nel gioco seleziona **Inglese**, salvo che tu abbia scelto un'altra lingua da sostituire.\n\nPer ripristinare i file originali, chiudi il gioco e scegli **2** nell'installer.\n\nInstallazione verificata sull'installazione Steam locale: **160.672 / 160.672 chiavi (100,00%)**, 0 fallback sull'inglese e 163 test unitari superati. Resa grafica non verificata in gioco.\n\nSHA-256 dell'EXE: `61f902e33a90fb96ca931f3c414554185307faefecece7363a614d85c687b6b6`\n",
+     "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/tag/v1.0.4238634.0",
+     "prerelease": false,
+     "assets": [
+      {
+       "name": "Aniimo-Italian-Translation.exe",
+       "size": 49299024,
+       "downloads": 2,
+       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4238634.0/Aniimo-Italian-Translation.exe"
+      }
+     ],
+     "download": {
+      "name": "Aniimo-Italian-Translation.exe",
+      "size": 49299024,
+      "downloads": 2,
+      "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4238634.0/Aniimo-Italian-Translation.exe"
+     },
+     "downloads": 2
+    },
     {
      "tag": "v1.0.4192295.0",
      "name": "v1.0.4192295.0 - Aniimo Stagione 2, aggiornamento Steam",
@@ -219,17 +242,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 31099458,
-       "downloads": 18,
+       "downloads": 19,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4192295.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 31099458,
-      "downloads": 18,
+      "downloads": 19,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4192295.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 18
+     "downloads": 19
     },
     {
      "tag": "v1.0.4175311.0",
@@ -460,29 +483,6 @@
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3857679.0/Aniimo-Italian-Translation.exe"
      },
      "downloads": 90
-    },
-    {
-     "tag": "v1.0.3846247.0",
-     "name": "v1.0.3846247.0 - Autumn Wonderfest & Halloween Update",
-     "date": "2026-10-29T19:39:01Z",
-     "body": "# Aniimo — Traduzione italiana 1.0.3846247.0\n\nAggiornamento completo per la grande patch client Steam **1.0.3846247.0** (build 3846247) — **Autumn Wonderfest & Halloween Update**, con compatibilità confermata e testi al 100,00%.\n\n### Novità dell'aggiornamento:\n\n- **Supporto ufficiale alla build Steam 3846247 (Autumn Wonderfest & Halloween Update)**:\n  - Catalogo espanso a **134.277 chiavi totali** (+21.859 tra nuove chiavi ed espansioni di contenuti).\n  - Copertura di traduzione confermata al **100,00%** con **0 stringhe mancanti** e **0 fallback**.\n  - Piena compatibilità con l'aggiornamento autunnale e di Halloween rilasciato su Steam il 29 ottobre 2026.\n- **Grandi contenuti tradotti**:\n  - **Festival delle Meraviglie Autunnale (Autumn Wonderfest)**: missioni evento, gare, stand, raduni, spettacoli di gorgoglii, festival dell'acqua dei Lilipole e Sugarfish, ricompense celebrative.\n  - **Speciale Halloween**: missioni e dialoghi dell'incredibile Aeon Zucca (*Pumpkin Aeon*), decorazioni a tema, forzieri misteriosi e oggetti da collezione.\n  - **Nuova area campeggio / Parco camper (RV Park)**: tradotte tutte le interazioni, descrizioni e missioni dell'area camper (*Sea of Flowers*), gestione delle piattaforme dell'avamposto e spedizioni degli Aniimo.\n  - **Nuove aree, isole e dungeon**: Cascate Sfioranubi (*Cloudreach Falls*), Gola delle Acque Selvagge, Faglia di Squarciocielo, Villaggio Marespecchio (*Mirrorsea Village*), Prova delle Rapide Impetuose (*Rushing Rapids Trial*), Secche Appiccicose (*Sticky Shoals*).\n  - **Nuove creature Aniimo e varianti Alfa/Omega**: Sugartini, Dewple, Ekrim, Jeglid, Lilipole, Popapus, Crocobask, Jeburst, Jabster, Scarlite e relative forme e abilità.\n  - **Nuove storie ed indagini**: dialoghi e missioni narrative di Ben, Capovillaggio Antara, Dr. Lewis, Nicole, Thesseo, Fannie, Lyle, Hoppy, Itsy, Lainey, Robin, Kyle e Jett.\n- **Tutte le funzionalità confermate e operative**:\n  - Selezione della lingua da sostituire (opzione `8` nel menu o parametro `--target`): mantieni sia l'Inglese che l'Italiano attivi e selezionabili nelle impostazioni del gioco.\n  - Supporto nativo ai nuovi bundle grafici e font di gioco.\n  - Avviso dedicato per versioni non-Steam (Pawprint o standalone).\n  - Sincronizzazione automatica della cache `LuaCacheVer.txt` e verifica d'integrità.\n  - Backup e ripristino automatici con un clic (opzione `2`).\n- **Qualità e test**:\n  - Suite completa di **161 test unitari superati con successo** (0 errori, 0 fallimenti).\n  - Verifica d'installazione reale e controllo integrità al 100% sui file di gioco Steam.\n\n### Installazione\n\n1. Chiudi Aniimo e il launcher.\n2. Apri **Aniimo-Italian-Translation.exe** e premi Invio (oppure opzione 8 per cambiare la lingua da sostituire).\n3. Nel gioco seleziona la lingua sostituita (Inglese per impostazione predefinita, oppure la lingua scelta).\n\nSe il gioco non viene trovato automaticamente, sposta l'installer accanto ad `Aniimo.exe` e riaprilo, oppure seleziona la cartella con l'opzione 4.\n",
-     "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/tag/v1.0.3846247.0",
-     "prerelease": false,
-     "assets": [
-      {
-       "name": "Aniimo-Italian-Translation.exe",
-       "size": 46839687,
-       "downloads": 48,
-       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3846247.0/Aniimo-Italian-Translation.exe"
-      }
-     ],
-     "download": {
-      "name": "Aniimo-Italian-Translation.exe",
-      "size": 46839687,
-      "downloads": 48,
-      "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.3846247.0/Aniimo-Italian-Translation.exe"
-     },
-     "downloads": 48
     }
    ]
   },
@@ -514,7 +514,7 @@
       {
        "name": "AION2_Italiano_Setup_1.0.1_build26429009.exe",
        "size": 27257011,
-       "downloads": 7,
+       "downloads": 8,
        "url": "https://github.com/Sici29/AION2-Italian-Translation/releases/download/1.0.1/AION2_Italiano_Setup_1.0.1_build26429009.exe"
       },
       {
@@ -533,10 +533,10 @@
      "download": {
       "name": "AION2_Italiano_Setup_1.0.1_build26429009.exe",
       "size": 27257011,
-      "downloads": 7,
+      "downloads": 8,
       "url": "https://github.com/Sici29/AION2-Italian-Translation/releases/download/1.0.1/AION2_Italiano_Setup_1.0.1_build26429009.exe"
      },
-     "downloads": 11
+     "downloads": 12
     },
     {
      "tag": "1.0.0",
@@ -701,17 +701,17 @@
       {
        "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
        "size": 17363254,
-       "downloads": 9,
+       "downloads": 10,
        "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
       }
      ],
      "download": {
       "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
       "size": 17363254,
-      "downloads": 9,
+      "downloads": 10,
       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
      },
-     "downloads": 9
+     "downloads": 10
     },
     {
      "tag": "sc-4.10-r6",
