@@ -778,12 +778,6 @@ def pagina_gioco(g, altri, hub, versione_css) -> str:
         ("È gratis?", "Sì, e resta gratis. Se ti è utile puoi offrirmi un caffè, ma non è mai obbligatorio."),
         ("È una traduzione ufficiale?", f"No: è amatoriale, fatta da Sici29, e non è affiliata a {chi}. {avvertenza}"),
         (
-            "Windows dice che il file potrebbe essere pericoloso",
-            "È l'avviso che Windows mostra per i programmi gratuiti senza una firma digitale a pagamento. "
-            "Premi «Ulteriori informazioni» e poi «Esegui comunque». Scarica il file solo da questa pagina "
-            "o dalla pagina GitHub della traduzione.",
-        ),
-        (
             "E quando il gioco si aggiorna?",
             "Se l'aggiornamento cambia i testi, esce una versione nuova della traduzione: la trovi qui, "
             "e l'installer ti avvisa quando lo riapri."
@@ -791,6 +785,20 @@ def pagina_gioco(g, altri, hub, versione_css) -> str:
         ),
     ]
     domande_html = "".join(f"<h3>{e(d)}</h3><p>{e(r)}</p>" for d, r in domande)
+
+    # Il confronto riguarda l'allegato scelto, anche quando ci sono più EXE.
+    link_verifica = ultima.get("url") or g["url_repo"]
+    domande_html += (
+        "<h3>Windows mostra un avviso. Come controllo il download?</h3>"
+        "<p>Lascia chiuso il file e mantieni attive le protezioni di Windows. "
+        f'Apri la <a href="{e(link_verifica)}">versione {e(tag)} su GitHub</a> '
+        f"e cerca <strong>{e(file['name'])}</strong>. "
+        "Se trovi un codice SHA-256 per questo file, confrontalo con quello del download.</p>"
+        "<p>In PowerShell scrivi <code>Get-FileHash -LiteralPath</code>, uno spazio e il percorso "
+        "completo del file tra virgolette e premi Invio. Confronta tutti i caratteri del valore "
+        "Hash. Se coincidono, il contenuto è lo stesso. Se i codici sono diversi, Windows "
+        "segnala una minaccia o hai ancora dubbi, non aprire il file.</p>"
+    )
 
     # --- versioni
     righe_versioni = []

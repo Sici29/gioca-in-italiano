@@ -687,7 +687,8 @@ h2 {
 .link-freccia { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
 
 .domande h3 { margin: 24px 0 6px; font-size: 18px; font-weight: 600; }
-.domande p { margin: 0; }
+.domande p { margin: 0; overflow-wrap: anywhere; }
+.domande p + p { margin-top: 12px; }
 
 .versioni { width: 100%; border-collapse: collapse; font-size: 15px; }
 .versioni th, .versioni td { padding: 10px 12px; border-bottom: 1px solid var(--line-soft); text-align: left; }

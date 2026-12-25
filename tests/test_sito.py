@@ -171,6 +171,19 @@ class Generazione(unittest.TestCase):
         self.assertIn('href="star-citizen/"', indice)
         self.assertNotIn("Vuota", indice)
 
+    def test_verifica_download_rimanda_alla_versione_e_al_file_giusti(self):
+        sito.genera(self.dati(), self.uscita)
+        for gioco, tag in (("aniimo", "v2"), ("star-citizen", "sc-4.10")):
+            with self.subTest(gioco=gioco):
+                pagina = self.leggi(f"{gioco}/index.html")
+                faq = pagina.split('<section class="domande">', 1)[1].split("</section>", 1)[0]
+                self.assertIn(f'href="https://github.com/Sici29/X/releases/tag/{tag}"', faq)
+                self.assertIn("Traduzione.exe", faq)
+                self.assertIn("SHA-256", faq)
+                self.assertIn("Get-FileHash -LiteralPath", faq)
+                self.assertIn("non aprire il file", faq)
+                self.assertNotIn("Esegui comunque", faq)
+
     def test_indirizzi_canonici_e_mappa_per_google(self):
         sito.genera(self.dati(), self.uscita)
         pagina = self.leggi("aniimo/index.html")
