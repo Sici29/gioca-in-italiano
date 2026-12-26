@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T22:09:52+00:00",
+ "generated_at": "2026-12-26T02:36:46+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -13,7 +13,10 @@
     "pushed_at": "2026-11-11T11:32:46Z"
    },
    "marker": {
-    "steam_appid": 4508340
+    "nome_gioco": "Neverness to Everness",
+    "steam_appid": 4508340,
+    "cover_url": "https://media.rawg.io/media/games/60f/60fdfa338290f6c2eeb62817d23d8c1c.jpg",
+    "motore_installazione": "unreal_pak"
    },
    "releases": [
     {
@@ -216,17 +219,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 49299024,
-       "downloads": 22,
+       "downloads": 27,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4238634.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 49299024,
-      "downloads": 22,
+      "downloads": 27,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4238634.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 22
+     "downloads": 27
     },
     {
      "tag": "v1.0.4192295.0",
@@ -588,6 +591,9 @@
     "pushed_at": "2026-11-05T18:43:50Z"
    },
    "marker": {
+    "nome_gioco": "Fatekeeper",
+    "cover_url": null,
+    "motore_installazione": "unreal_pak",
     "steam_appid": 2186990
    },
    "releases": [
@@ -678,7 +684,10 @@
     "pushed_at": "2026-12-20T09:30:43Z"
    },
    "marker": {
-    "steam_appid": 5279840
+    "nome_gioco": "Star Citizen",
+    "steam_appid": null,
+    "cover_url": "https://robertsspaceindustries.com/media/x2o0x2o0x2o0x2o0x2o0x2o0/source/Star-Citizen.jpg",
+    "motore_installazione": "global_ini"
    },
    "releases": [
     {
@@ -923,7 +932,10 @@
     "pushed_at": "2026-10-13T08:55:44Z"
    },
    "marker": {
-    "steam_appid": 1797880
+    "nome_gioco": "Lost Light",
+    "steam_appid": 1797880,
+    "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1797880/header.jpg",
+    "motore_installazione": "bindict_patch"
    },
    "releases": [
     {
@@ -961,7 +973,10 @@
     "pushed_at": "2026-09-28T15:42:13Z"
    },
    "marker": {
-    "steam_appid": 2399830
+    "nome_gioco": "ARK: Survival Ascended",
+    "steam_appid": 2399830,
+    "cover_url": null,
+    "motore_installazione": "unreal_pak"
    },
    "releases": [
     {
