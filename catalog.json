@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T02:36:46+00:00",
+ "generated_at": "2026-12-27T06:28:48+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -30,7 +30,7 @@
       {
        "name": "Installatore_Traduzione_NTE.exe",
        "size": 18290194,
-       "downloads": 56,
+       "downloads": 60,
        "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
       },
       {
@@ -43,10 +43,10 @@
      "download": {
       "name": "Installatore_Traduzione_NTE.exe",
       "size": 18290194,
-      "downloads": 56,
+      "downloads": 60,
       "url": "https://github.com/Sici29/NTE-Italian-Translation/releases/download/v1.5/Installatore_Traduzione_NTE.exe"
      },
-     "downloads": 64
+     "downloads": 68
     },
     {
      "tag": "v1.4",
@@ -219,17 +219,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 49299024,
-       "downloads": 27,
+       "downloads": 31,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4238634.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 49299024,
-      "downloads": 27,
+      "downloads": 31,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4238634.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 27
+     "downloads": 31
     },
     {
      "tag": "v1.0.4192295.0",
@@ -701,17 +701,17 @@
       {
        "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
        "size": 17363254,
-       "downloads": 11,
+       "downloads": 13,
        "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
       }
      ],
      "download": {
       "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
       "size": 17363254,
-      "downloads": 11,
+      "downloads": 13,
       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
      },
-     "downloads": 11
+     "downloads": 13
     },
     {
      "tag": "sc-4.10-r6",
