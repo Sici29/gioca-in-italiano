@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T17:58:37+00:00",
+ "generated_at": "2026-12-31T22:09:32+00:00",
  "user": "Sici29",
  "entries": [
   {
@@ -219,17 +219,17 @@
       {
        "name": "Aniimo-Italian-Translation.exe",
        "size": 49296757,
-       "downloads": 22,
+       "downloads": 27,
        "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4263658.0/Aniimo-Italian-Translation.exe"
       }
      ],
      "download": {
       "name": "Aniimo-Italian-Translation.exe",
       "size": 49296757,
-      "downloads": 22,
+      "downloads": 27,
       "url": "https://github.com/Sici29/Aniimo-Italian-Translation/releases/download/v1.0.4263658.0/Aniimo-Italian-Translation.exe"
      },
-     "downloads": 22
+     "downloads": 27
     },
     {
      "tag": "v1.0.4238634.0",
@@ -701,17 +701,17 @@
       {
        "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
        "size": 17363254,
-       "downloads": 17,
+       "downloads": 20,
        "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
       }
      ],
      "download": {
       "name": "StarCitizen_Traduzione_Italiana_5.0_R1.exe",
       "size": 17363254,
-      "downloads": 17,
+      "downloads": 20,
       "url": "https://github.com/Sici29/SC-Italian-Translation/releases/download/sc-5.0-r1/StarCitizen_Traduzione_Italiana_5.0_R1.exe"
      },
-     "downloads": 17
+     "downloads": 20
     },
     {
      "tag": "sc-4.10-r6",
@@ -990,17 +990,17 @@
       {
        "name": "ARK-Survival-Ascended-Traduzione-Italiana.exe",
        "size": 10636096,
-       "downloads": 8,
+       "downloads": 9,
        "url": "https://github.com/Sici29/ARK-Survival-Ascended-Italian-Translation/releases/download/v2.1.2/ARK-Survival-Ascended-Traduzione-Italiana.exe"
       }
      ],
      "download": {
       "name": "ARK-Survival-Ascended-Traduzione-Italiana.exe",
       "size": 10636096,
-      "downloads": 8,
+      "downloads": 9,
       "url": "https://github.com/Sici29/ARK-Survival-Ascended-Italian-Translation/releases/download/v2.1.2/ARK-Survival-Ascended-Traduzione-Italiana.exe"
      },
-     "downloads": 8
+     "downloads": 9
     },
     {
      "tag": "v2.1.1",
